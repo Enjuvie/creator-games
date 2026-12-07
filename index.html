@@ -233,7 +233,7 @@ footer b{color:var(--muted);font-weight:600}
   </div>
 
   <header class="hero">
-    <span class="kicker" id="month-label">November 2026</span>
+    <span class="kicker" id="month-label"></span>
     <h1><span class="pool" id="pool">$3,000</span>.<br>Three places.<br>One month.</h1>
     <p class="lede" id="lede"></p>
     <div class="purse" id="purse"></div>
@@ -258,7 +258,7 @@ footer b{color:var(--muted);font-weight:600}
 
   <section class="rules" aria-label="The rules">
     <div class="rule hi"><span class="ic" aria-hidden="true">💰</span><h3>Sales decide the order</h3><p id="r-gmv">Your place on this board is the sales your videos bring in when we run them as ads, as Meta reports them. Only videos you launch this month count. Not how many videos you made.</p></div>
-    <div class="rule hi"><span class="ic" aria-hidden="true">🔓</span><h3>Five videos to be eligible</h3><p id="r-gate">You need five approved videos this month to win any of the cash. Below that you stay on the board but cannot take a place.</p></div>
+    <div class="rule hi"><span class="ic" aria-hidden="true">🔓</span><h3 id="r-gate-h">Five videos to be eligible</h3><p id="r-gate">You need five approved videos this month to win any of the cash. Below that you stay on the board but cannot take a place.</p></div>
     <div class="rule"><span class="ic" aria-hidden="true">♾️</span><h3>No limit</h3><p id="r-nolimit">Post as many videos as you want. There is no cap.</p></div>
     <div class="rule"><span class="ic" aria-hidden="true">⚡</span><h3>A video counts when you upload it</h3><p>It shows as in review until we approve it. A rejected video comes off your count.</p></div>
     <div class="rule"><span class="ic" aria-hidden="true">🕐</span><h3>The month</h3><p id="r-window">The month runs on US Pacific time, start to finish.</p></div>
@@ -270,18 +270,23 @@ footer b{color:var(--muted);font-weight:600}
   </footer>
 </div>
 
-<script id="board-data" type="application/json">{"config": {"title": "Enjuvie Creator Games", "month_label": "November 2026", "start": "2026-11-01", "end": "2026-11-30", "timezone": "America/Los_Angeles", "prize_pool": "$3,000", "prizes": [{"place": 1, "amount": "$1,500", "share": "50% of the pool"}, {"place": 2, "amount": "$900", "share": "30% of the pool"}, {"place": 3, "amount": "$600", "share": "20% of the pool"}], "qualify_min": 5, "qualify_on": "approved", "count_statuses": ["approved", "pending", "revision_requested"], "media_types": ["video"], "gmv_source": "meta"}, "prizes": [{"place": 1, "amount": "$1,500", "share": "50% of the pool"}, {"place": 2, "amount": "$900", "share": "30% of the pool"}, {"place": 3, "amount": "$600", "share": "20% of the pool"}], "rows": [{"name": "Kershey A.", "approved": 8, "in_review": 0, "last": "2026-11-25T23:57:33.377Z", "gmv_cents": 1615927, "conversions": 234, "by_day": {"2026-11-02": 2, "2026-11-07": 1, "2026-11-12": 1, "2026-11-16": 1, "2026-11-23": 1, "2026-11-25": 2}, "total": 8, "days_active": 6, "rank": 1, "gate_have": 8, "qualified": true, "to_qualify": 0, "prize": {"place": 1, "amount": "$1,500", "share": "50% of the pool"}, "move": 0, "new": false, "gap_cents": null}, {"name": "Jessica V.", "approved": 7, "in_review": 0, "last": "2026-11-25T00:36:25.719Z", "gmv_cents": 1407408, "conversions": 214, "by_day": {"2026-11-04": 1, "2026-11-10": 3, "2026-11-20": 1, "2026-11-24": 2}, "total": 7, "days_active": 4, "rank": 2, "gate_have": 7, "qualified": true, "to_qualify": 0, "prize": {"place": 2, "amount": "$900", "share": "30% of the pool"}, "move": 0, "new": false, "gap_cents": 208519}, {"name": "Cloe P.", "approved": 21, "in_review": 0, "last": "2026-11-30T04:05:26.307Z", "gmv_cents": 1100829, "conversions": 158, "by_day": {"2026-11-09": 3, "2026-11-16": 1, "2026-11-17": 2, "2026-11-18": 3, "2026-11-20": 4, "2026-11-25": 4, "2026-11-28": 1, "2026-11-29": 3}, "total": 21, "days_active": 8, "rank": 3, "gate_have": 21, "qualified": true, "to_qualify": 0, "prize": {"place": 3, "amount": "$600", "share": "20% of the pool"}, "move": 0, "new": false, "gap_cents": 306579}, {"name": "Tammy N.", "approved": 2, "in_review": 0, "last": "2026-11-26T03:17:03.083Z", "gmv_cents": 178324, "conversions": 23, "by_day": {"2026-11-19": 1, "2026-11-25": 1}, "total": 2, "days_active": 2, "rank": 4, "gate_have": 2, "qualified": false, "to_qualify": 3, "prize": null, "move": 0, "new": false, "gap_cents": 922505}, {"name": "Jennifer P.", "approved": 7, "in_review": 0, "last": "2026-11-13T00:21:21.286Z", "gmv_cents": 48385, "conversions": 6, "by_day": {"2026-11-06": 4, "2026-11-12": 3}, "total": 7, "days_active": 2, "rank": 5, "gate_have": 7, "qualified": true, "to_qualify": 0, "prize": null, "move": 0, "new": false, "gap_cents": 129939}, {"name": "Pammy O.", "approved": 12, "in_review": 0, "last": "2026-11-25T20:12:04.438Z", "gmv_cents": 36022, "conversions": 5, "by_day": {"2026-11-18": 8, "2026-11-25": 4}, "total": 12, "days_active": 2, "rank": 6, "gate_have": 12, "qualified": true, "to_qualify": 0, "prize": null, "move": 0, "new": false, "gap_cents": 12363}, {"name": "Grace T.", "approved": 3, "in_review": 0, "last": "2026-11-26T11:38:38.782Z", "gmv_cents": 8196, "conversions": 1, "by_day": {"2026-11-06": 1, "2026-11-11": 1, "2026-11-26": 1}, "total": 3, "days_active": 3, "rank": 7, "gate_have": 3, "qualified": false, "to_qualify": 2, "prize": null, "move": 0, "new": false, "gap_cents": 27826}, {"name": "Gigi O.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 5, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Lynette M.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 5, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Rachel H.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 5, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Roxanne T.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 5, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Sophia J.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 5, "prize": null, "move": null, "new": false, "gap_cents": null}], "players": 12, "videos": 60, "gmv_cents": 4395091, "conversions": 641, "gmv_through": "2026-11-30", "qualified": 5, "last_video": "2026-11-30T04:05:26.307Z", "built_at": "2026-12-03T14:07:45+00:00"}</script>
+<script id="board-data" type="application/json">{"config": {"title": "Enjuvie Creator Games", "month_label": "December 2026", "start": "2026-12-03", "end": "2026-12-31", "window_note": "Videos from Dec 1 and 2 do not count.", "timezone": "America/Los_Angeles", "prize_pool": "$1,500", "prizes": [{"place": 1, "amount": "$700", "share": "47% of the pool"}, {"place": 2, "amount": "$500", "share": "33% of the pool"}, {"place": 3, "amount": "$300", "share": "20% of the pool"}], "qualify_on": "sales", "qualify_min_cents": 200000, "count_statuses": ["approved", "pending", "revision_requested"], "media_types": ["video"], "gmv_source": "meta"}, "prizes": [{"place": 1, "amount": "$700", "share": "47% of the pool"}, {"place": 2, "amount": "$500", "share": "33% of the pool"}, {"place": 3, "amount": "$300", "share": "20% of the pool"}], "rows": [{"name": "Kershey A.", "approved": 1, "in_review": 0, "last": "2026-12-06T06:14:13.987Z", "gmv_cents": 0, "conversions": 0, "by_day": {"2026-12-05": 1}, "total": 1, "days_active": 1, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Cloe P.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Gigi O.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Grace T.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Jennifer P.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Jessica V.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Lynette M.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Pammy O.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Rachel H.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Roxanne T.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Sophia J.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}, {"name": "Tammy N.", "approved": 0, "in_review": 0, "last": "", "gmv_cents": 0, "conversions": 0, "by_day": {}, "total": 0, "days_active": 0, "rank": null, "gate_have": 0, "qualified": false, "to_qualify": 200000, "prize": null, "move": null, "new": false, "gap_cents": null}], "players": 12, "videos": 1, "gmv_cents": 0, "conversions": 0, "gmv_through": "2026-12-06", "qualified": 0, "last_video": "2026-12-06T06:14:13.987Z", "built_at": "2026-12-07T07:32:58+00:00"}</script>
 <script>
 (function(){
   var data   = JSON.parse(document.getElementById('board-data').textContent);
   var cfg    = data.config, rows = data.rows, prizes = data.prizes || [];
   var GATE   = cfg.qualify_min || 0;
   var ON     = cfg.qualify_on === 'approved' ? 'approved' : 'total';
+  // December 2026 on: eligibility can be a sales floor instead of a video count.
+  var SALES  = cfg.qualify_on === 'sales';
+  var MONTH  = cfg.month_label.split(' ')[0];
   var $      = function(id){ return document.getElementById(id); };
   function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function plural(n, w){ return n + ' ' + w + (n === 1 ? '' : 's'); }
   var USD = new Intl.NumberFormat('en-US', {style:'currency', currency:'USD', maximumFractionDigits:0});
   function money(cents){ return USD.format((cents || 0) / 100); }
+  // Own formatter: the lede runs before `fmt` / `startNoon` are assigned below.
+  function shortDay(ymd){ return new Date(ymd + 'T12:00:00Z').toLocaleDateString('en-US', {month:'short', day:'numeric', timeZone:'UTC'}); }
 
   $('brand').textContent = cfg.title;
   $('month-label').textContent = cfg.month_label;
@@ -289,7 +294,9 @@ footer b{color:var(--muted);font-weight:600}
   (function(){
     var amounts = prizes.slice(0,3).map(function(p){ return p.amount; });
     var l = $('lede'); l.textContent = '';
-    l.appendChild(document.createTextNode('Get ' + plural(GATE, 'video') + ' approved in ' + cfg.month_label.split(' ')[0] + '. '));
+    l.appendChild(document.createTextNode(SALES
+      ? 'Make videos from ' + shortDay(cfg.start) + ' to ' + shortDay(cfg.end) + ' that sell at least ' + money(cfg.qualify_min_cents) + '. '
+      : 'Get ' + plural(GATE, 'video') + ' approved in ' + MONTH + '. '));
     l.appendChild(document.createTextNode('Then the three creators who sell the most win '));
     amounts.forEach(function(a, i){
       l.appendChild(el('b', null, a));
@@ -398,11 +405,13 @@ footer b{color:var(--muted);font-weight:600}
     var s = $('status'); s.textContent = '';
     if (nq === 0){
       s.appendChild(el('b', null, 'Nobody'));
-      s.appendChild(document.createTextNode(' has ' + plural(GATE, 'video') + ' approved yet. '));
+      s.appendChild(document.createTextNode(SALES
+        ? ' has reached ' + money(cfg.qualify_min_cents) + ' in sales yet. '
+        : ' has ' + plural(GATE, 'video') + ' approved yet. '));
     } else {
       s.appendChild(el('b', null, nq + ' of ' + rows.length));
       s.appendChild(document.createTextNode(' creators ' + (nq === 1 ? 'has ' : 'have ') +
-        plural(GATE, 'video') + ' approved. '));
+        (SALES ? 'reached ' + money(cfg.qualify_min_cents) + ' in sales. ' : plural(GATE, 'video') + ' approved. ')));
     }
     if (data.gmv_cents){
       s.appendChild(el('b', null, money(data.gmv_cents)));
@@ -462,12 +471,19 @@ footer b{color:var(--muted);font-weight:600}
     } else if (r.qualified){
       top.appendChild(el('span', 'chip q', 'Qualified'));
     } else {
-      top.appendChild(el('span', 'chip l', r.gate_have + ' of ' + GATE + ' videos approved'));
+      top.appendChild(el('span', 'chip l', SALES
+        ? money(r.to_qualify) + ' to qualify'
+        : r.gate_have + ' of ' + GATE + ' videos approved'));
     }
     who.appendChild(top);
 
     // Before the gate: pips to the gate. After it: progress against the leader.
-    if (r.qualified){
+    if (SALES && !r.qualified){
+      // Sales floor: one bar filling towards the floor.
+      var xq = el('div', 'xp'); xq.setAttribute('aria-hidden','true');
+      var fq = el('i'); fq.style.setProperty('--w', (r.gmv_cents ? Math.max(4, Math.round(r.gmv_cents / cfg.qualify_min_cents * 100)) : 0) + '%');
+      xq.appendChild(fq); who.appendChild(xq);
+    } else if (r.qualified){
       var xp = el('div', 'xp'); xp.setAttribute('aria-hidden','true');
       var fillpc = leader ? Math.max(6, Math.round(r.gmv_cents / leader * 100)) : 0;
       var f = el('i'); f.style.setProperty('--w', fillpc + '%'); xp.appendChild(f);
@@ -492,7 +508,8 @@ footer b{color:var(--muted);font-weight:600}
       else if (!r.gmv_cents) bits.push('no sales yet');
     } else {
       bits.push('No videos yet');
-      bits.push(plural(GATE, 'video') + ' approved to be eligible');
+      bits.push(SALES ? money(cfg.qualify_min_cents) + ' in sales to be eligible'
+                      : plural(GATE, 'video') + ' approved to be eligible');
     }
     bits.forEach(function(b, bi){
       if (bi) sub.appendChild(el('s', null, '·'));
@@ -508,7 +525,8 @@ footer b{color:var(--muted);font-weight:600}
 
     li.setAttribute('aria-label', (r.rank ? 'Position ' + r.rank + ', ' : 'Unranked, ') + r.name +
       ', ' + money(r.gmv_cents) + ' of sales from ' + plural(r.total, 'video') +
-      (r.prize ? ', in line for ' + r.prize.amount : r.qualified ? ', qualified' : ', ' + r.to_qualify + ' more approved videos to qualify'));
+      (r.prize ? ', in line for ' + r.prize.amount : r.qualified ? ', qualified' : (SALES ? ', ' + money(r.to_qualify) + ' more in sales to qualify'
+                 : ', ' + r.to_qualify + ' more approved videos to qualify')));
     list.appendChild(li);
 
     if (ri === cutAfter && ri < rows.length - 1){
@@ -537,9 +555,16 @@ footer b{color:var(--muted);font-weight:600}
   $('d-today').textContent = before ? 'Not started' : after ? 'Finished' :
     'Day ' + (todayIdx + 1) + ' of ' + nDays;
   $('r-window').textContent = fmt(startNoon) + ' to ' + fmt(endNoon) + ', US Pacific time. ' +
-    'A video counts on the Pacific day you uploaded it.';
-  $('r-gate').textContent = 'You need ' + plural(GATE, 'approved video') + ' in ' +
-    cfg.month_label.split(' ')[0] + ' to win any of the cash. Below that you stay on the board but cannot take a place.';
+    'A video counts on the Pacific day you uploaded it.' + (cfg.window_note ? ' ' + cfg.window_note : '');
+  if (SALES){
+    $('r-gate-h').textContent = money(cfg.qualify_min_cents) + ' in sales to be eligible';
+    $('r-gate').textContent = 'Your videos need to bring in at least ' + money(cfg.qualify_min_cents) +
+      ' in sales to win any of the cash. Below that you stay on the board but cannot take a place. ' +
+      'If fewer than ' + prizes.length + ' creators get there, only those places are paid.';
+  } else {
+    $('r-gate').textContent = 'You need ' + plural(GATE, 'approved video') + ' in ' +
+      MONTH + ' to win any of the cash. Below that you stay on the board but cannot take a place.';
+  }
 
   /* ── stamp + self-refresh ────────────────────────────────────── */
   function ago(iso){
